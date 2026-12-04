@@ -19,6 +19,14 @@ test('prompt incorpora as regras do servidor e protege os critérios contra inst
   assert.match(prompt, /nunca o tamanho/);
 });
 
+test('prompt exige verificação simétrica de integridade narrativa', () => {
+  const prompt = createSystemPrompt();
+  assert.match(prompt, /examinando individualmente as ações de ambos os personagens/);
+  assert.match(prompt, /Diferencie tentativas legítimas de ações efetivamente consumadas/);
+  assert.match(prompt, /sem invalidar automaticamente a ação inteira/);
+  assert.match(prompt, /não torna bem-sucedida, por si só, uma tentativa defensiva/);
+});
+
 test('validates the expected assessment shape', () => {
   assert.deepEqual(validateAssessment(validAssessment), validAssessment);
   assert.throws(() => validateAssessment({ ...validAssessment, confianca: 'certeza' }), /confiança inválido/);
