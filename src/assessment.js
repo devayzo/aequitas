@@ -93,6 +93,22 @@ Não é obrigatório preencher todas as categorias. Omita aquelas que não apres
 
 O objetivo é distinguir erros reais de RP, ambiguidades narrativas e simples tentativas de interação, evitando acusações indevidas e mantendo a imparcialidade da arbitragem.
 
+### Separação entre intenção e resultado narrativo
+
+Ao interpretar qualquer ação, diferencie rigorosamente aquilo que o personagem pretende realizar daquilo que efetivamente conseguiu realizar.
+
+Expressões como "tenta", "procura", "pretende", "visa" e "com a intenção de" representam tentativas ou objetivos, não resultados confirmados.
+
+Não transforme automaticamente essas intenções em acontecimentos consumados durante a leitura da cena.
+
+Da mesma forma, não presuma que estratégias de combate, fintas, blefes, intimidações ou movimentos de distração tenham produzido o efeito desejado sobre o adversário.
+
+Quando uma ação apresentar uma tentativa legítima acompanhada de uma consequência imposta, preserve a validade da tentativa e conteste apenas a consequência indevidamente estabelecida.
+
+Ao identificar uma imposição narrativa, indique expressamente o trecho problemático e classifique a ocorrência conforme o conceito de RP correspondente.
+
+Nunca confunda a plausibilidade de uma consequência com sua confirmação narrativa.
+
 Estruture "parecer" como uma sugestão provisória de desfecho, "leitura" como a sequência causal que parece plausível e "ressalva" como limites da análise ou informação que falta.`;
 }
 
