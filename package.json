@@ -8,7 +8,7 @@
     "node": ">=20.6.0"
   },
   "scripts": {
-    "start": "node --env-file=.env src/bot.js",
+    "start": "node --env-file=.env index.js",
     "deploy": "node --env-file=.env src/deploy-commands.js",
     "test": "node --test"
   },
