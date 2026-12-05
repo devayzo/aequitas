@@ -1,4 +1,4 @@
-# AEQUITAS
+# ⚖️ AEQUITAS
 
 <p align="center">
   <strong>Logic over length.</strong><br>
@@ -9,9 +9,19 @@
   <em>Analise ações. Considere o contexto. Preserve a liberdade narrativa.</em>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-20.6%2B-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js 20.6 ou superior">
+  <img src="https://img.shields.io/badge/Discord.js-v14-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js v14">
+  <img src="https://img.shields.io/badge/IA-Chat_Completions-8A63D2?style=for-the-badge" alt="API compatível com Chat Completions">
+</p>
+
+<p align="center">
+  <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+</p>
+
 ---
 
-## Sobre o projeto
+## 🧭 Sobre o projeto
 
 O **AEQUITAS** é um bot para Discord que auxilia jogadores e moderadores na interpretação de cenas de roleplay (RP), especialmente em situações de combate e interação entre personagens.
 
@@ -19,9 +29,9 @@ A partir do contexto da cena, das ações dos participantes e das regras especí
 
 A proposta não é decidir quem vence uma disputa nem substituir a moderação. O AEQUITAS funciona como uma **ferramenta consultiva**: organiza os argumentos, aponta inconsistências, reconhece ambiguidades e apresenta interpretações alternativas para ajudar os envolvidos a chegar a uma resolução.
 
-> Escrever mais não significa estar mais certo. O que importa é a lógica por trás da ação.
+> ⚖️ **Escrever mais não significa estar mais certo.** O que importa é a lógica por trás da ação.
 
-## Princípios
+## 🏛️ Princípios
 
 O AEQUITAS foi concebido em torno de alguns princípios fundamentais:
 
@@ -33,9 +43,9 @@ O AEQUITAS foi concebido em torno de alguns princípios fundamentais:
 - **Transparência sobre incertezas:** quando faltarem informações ou houver mais de uma interpretação plausível, isso deve ser explicitado.
 - **Decisão humana:** jogadores e moderadores mantêm a palavra final e podem contestar o parecer.
 
-## Funcionalidades
+## ✨ Funcionalidades
 
-### Análise de cenas
+### 🔍 Análise de cenas
 
 O comando de análise recebe:
 
@@ -54,7 +64,7 @@ A resposta é apresentada em um embed no Discord, com:
 - **Confiança da análise:** indicação qualitativa — baixa, moderada ou alta.
 - **Ressalva:** limitações, ambiguidades ou informações que ainda seriam necessárias.
 
-### Regras personalizadas por servidor
+### ⚙️ Regras personalizadas por servidor
 
 Cada comunidade pode fornecer suas próprias regras para orientar as análises. Isso permite que o AEQUITAS considere sistemas de poderes, convenções narrativas e particularidades que variam entre servidores.
 
@@ -62,7 +72,7 @@ As regras podem ser consultadas, substituídas ou removidas por membros com a pe
 
 As configurações são armazenadas localmente em `data/guild-settings.json`, separadas por servidor.
 
-### Critérios narrativos
+### 🧠 Critérios narrativos
 
 A análise considera, entre outros aspectos:
 
@@ -79,7 +89,7 @@ A análise considera, entre outros aspectos:
 
 Esses conceitos não devem ser aplicados automaticamente. Uma ação pode ser legítima em sua intenção e, ao mesmo tempo, conter uma consequência contestável ou uma imposição narrativa. O objetivo é identificar precisamente o problema, sem invalidar desnecessariamente toda a ação ou presumir má-fé.
 
-## Comandos
+## 🤖 Comandos
 
 Todos os comandos estão agrupados em `/aequitas`.
 
@@ -91,7 +101,7 @@ Todos os comandos estão agrupados em `/aequitas`.
 | `/aequitas regras limpar:true` | Remove as regras personalizadas. Requer **Gerenciar servidor**. |
 | `/aequitas ajuda` | Exibe orientações de uso e critérios de análise. |
 
-### Limites dos campos
+### 📏 Limites dos campos
 
 O Discord impõe limites de caracteres aos campos utilizados pelo comando de análise:
 
@@ -103,7 +113,7 @@ O Discord impõe limites de caracteres aos campos utilizados pelo comando de an�
 | Informações adicionais | 800 caracteres |
 | Regras personalizadas | 3.500 caracteres |
 
-### Exemplo de utilização
+### 💬 Exemplo de utilização
 
 Imagine uma cena em que um personagem tenta atingir o adversário com um golpe corpo a corpo, enquanto o outro descreve uma tentativa de esquiva.
 
@@ -116,9 +126,9 @@ No comando `/aequitas analisar`, informe:
 
 O AEQUITAS avaliará a plausibilidade das duas ações e apresentará um parecer sobre o que pode acontecer, sem presumir que o golpe acertou ou que a esquiva foi bem-sucedida apenas porque um dos jogadores declarou esse resultado.
 
-## Instalação
+## 🚀 Instalação
 
-### Requisitos
+### 📋 Requisitos
 
 - [Node.js](https://nodejs.org/) **20.6.0 ou superior**.
 - Uma aplicação e um bot criados no [Discord Developer Portal](https://discord.com/developers/applications).
@@ -195,7 +205,7 @@ No Discord Developer Portal, gere um link de instalação para sua aplicação c
 
 Conceda as permissões necessárias para visualizar os canais em que será utilizado, enviar mensagens e incorporar links (embeds). As permissões efetivas também dependem das configurações de cada canal.
 
-## Configuração
+## 🔧 Configuração
 
 O AEQUITAS utiliza variáveis de ambiente para conectar-se ao Discord e ao provedor de IA.
 
@@ -208,7 +218,7 @@ O AEQUITAS utiliza variáveis de ambiente para conectar-se ao Discord e ao prove
 | `AI_BASE_URL` | Não | `https://api.openai.com/v1` |
 | `AI_MODEL` | Não | `gpt-4o-mini` |
 
-### Provedores de IA
+### 🌐 Provedores de IA
 
 Por padrão, o projeto utiliza a API da OpenAI. Também é possível configurar outro serviço que implemente o formato compatível utilizado pelo bot.
 
@@ -222,7 +232,7 @@ O serviço precisa aceitar requisições para `POST /chat/completions`, autentic
 
 A compatibilidade depende da implementação do provedor. Nem todo serviço que oferece uma API semelhante aceita necessariamente todos esses parâmetros.
 
-## Privacidade e armazenamento
+## 🔒 Privacidade e armazenamento
 
 É importante entender como os dados são tratados:
 
@@ -232,11 +242,11 @@ A compatibilidade depende da implementação do provedor. Nem todo serviço que 
 - As regras personalizadas dos servidores são armazenadas localmente em `data/guild-settings.json`.
 - As práticas de retenção, processamento e uso dos dados enviados dependem do provedor de IA, de suas políticas e da conta utilizada.
 
-**Não envie informações privadas ou conteúdo que não deva ser compartilhado com o provedor de IA ou com os participantes que podem visualizar o canal.**
+> 🔐 **Atenção:** não envie informações privadas ou conteúdo que não deva ser compartilhado com o provedor de IA ou com os participantes que podem visualizar o canal.
 
 Mantenha o arquivo `.env` fora do controle de versão. Nunca publique tokens do Discord ou chaves de API.
 
-## Limitações conhecidas
+## ⚠️ Limitações conhecidas
 
 O AEQUITAS é uma ferramenta de apoio baseada em IA e, portanto, não oferece garantia de interpretação perfeita.
 
@@ -249,13 +259,13 @@ Entre as limitações que devem ser consideradas:
 - **Confiança estimada:** o nível de confiança é uma avaliação qualitativa produzida pelo modelo, não uma medida estatística de precisão.
 - **Dependência externa:** a análise exige conexão com o provedor de IA e pode falhar por indisponibilidade, configuração incorreta ou limites do serviço.
 
-Por isso, o parecer deve ser tratado como uma contribuição para a discussão, não como uma sentença. Jogadores e moderadores podem solicitar esclarecimentos, contestar premissas e decidir o resultado final.
+> 💡 **Lembre-se:** o parecer deve ser tratado como uma contribuição para a discussão, não como uma sentença. Jogadores e moderadores podem solicitar esclarecimentos, contestar premissas e decidir o resultado final.
 
-## Desenvolvimento
+## 🛠️ Desenvolvimento
 
 O projeto utiliza JavaScript com módulos ES, [Node.js](https://nodejs.org/) e [discord.js](https://discord.js.org/).
 
-### Scripts disponíveis
+### 📦 Scripts disponíveis
 
 | Comando | Função |
 | --- | --- |
@@ -263,7 +273,7 @@ O projeto utiliza JavaScript com módulos ES, [Node.js](https://nodejs.org/) e [
 | `npm run deploy` | Registra ou atualiza os comandos de aplicação no Discord. |
 | `npm test` | Executa os testes automatizados com o test runner nativo do Node.js. |
 
-### Estrutura principal
+### 🗂️ Estrutura principal
 
 ```text
 aequitas/
@@ -284,7 +294,7 @@ aequitas/
 └── README.md
 ```
 
-## Contribuição
+## 🤝 Contribuição
 
 Sugestões, relatos de problemas e melhorias são bem-vindos.
 
@@ -295,6 +305,13 @@ Sugestões, relatos de problemas e melhorias são bem-vindos.
 
 Ao propor mudanças nos critérios de análise, preserve os princípios centrais do projeto: imparcialidade, coerência contextual, distinção entre tentativa e resultado e respeito à autonomia narrativa dos participantes.
 
-## Licença
+## 📄 Licença
 
 Nenhuma licença de uso foi identificada nesta versão do repositório. Consulte o responsável pelo projeto antes de redistribuir ou incorporar o código em outros projetos.
+
+---
+
+<p align="center">
+  <strong>⚖️ AEQUITAS</strong><br>
+  <sub><em>Logic over length. Fairness through reason.</em></sub>
+</p>
